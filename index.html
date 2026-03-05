@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Real Broker BC • New Agent Mentor Program</title>
+  <meta name="description" content="Real Broker BC New Agent Mentor Program: requirements, steps, mentor agreement, and training resources." />
+  <style>
+    :root{
+      --bg:#0b0f14;
+      --panel:#0f1620;
+      --card:#121c28;
+      --text:#e8eef6;
+      --muted:#b4c0d1;
+      --line:rgba(255,255,255,.10);
+      --accent:#7dd3fc;
+      --accent2:#a78bfa;
+      --good:#34d399;
+      --warn:#fbbf24;
+      --shadow: 0 20px 50px rgba(0,0,0,.35);
+      --radius:18px;
+      --max: 1080px;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
+      background: radial-gradient(1000px 600px at 20% 0%, rgba(167,139,250,.18), transparent 60%),
+                  radial-gradient(900px 500px at 80% 10%, rgba(125,211,252,.16), transparent 55%),
+                  var(--bg);
+      color:var(--text);
+      line-height:1.5;
+    }
+    a{color:var(--accent); text-decoration:none}
+    a:hover{text-decoration:underline}
+    header{
+      position:sticky; top:0; z-index:50;
+      backdrop-filter: blur(10px);
+      background: rgba(11,15,20,.72);
+      border-bottom:1px solid var(--line);
+    }
+    .nav{
+      max-width:var(--max);
+      margin:0 auto;
+      padding:14px 18px;
+      display:flex;
+      gap:14px;
+      align-items:center;
+      justify-content:space-between;
+    }
+    .brand{
+      display:flex; gap:10px; align-items:center;
+      font-weight:700;
+      letter-spacing:.2px;
+      white-space:nowrap;
+    }
+    .dot{
+      width:10px; height:10px; border-radius:999px;
+      background: linear-gradient(135deg, var(--accent), var(--accent2));
+      box-shadow: 0 0 0 4px rgba(125,211,252,.12);
+    }
+    .navlinks{
+      display:flex; flex-wrap:wrap;
+      gap:10px;
+      align-items:center;
+      justify-content:flex-end;
+      font-size:14px;
+    }
+    .pill{
+      padding:8px 10px;
+      border:1px solid var(--line);
+      border-radius:999px;
+      background: rgba(255,255,255,.03);
+    }
+    .pill:hover{background: rgba(255,255,255,.06); text-decoration:none}
+    main{max-width:var(--max); margin:0 auto; padding:34px 18px 80px}
+    .hero{
+      padding:28px 24px;
+      border:1px solid var(--line);
+      background: linear-gradient(180deg, rgba(255,255,255,.05), rgba(255,255,255,.02));
+      border-radius:var(--radius);
+      box-shadow: var(--shadow);
+      overflow:hidden;
+      position:relative;
+    }
+    .hero:after{
+      content:"";
+      position:absolute; inset:-150px -200px auto auto;
+      width:420px; height:420px;
+      background: radial-gradient(circle at 30% 30%, rgba(125,211,252,.22), transparent 55%),
+                  radial-gradient(circle at 70% 60%, rgba(167,139,250,.20), transparent 55%);
+      transform: rotate(12deg);
+      pointer-events:none;
+      filter: blur(.2px);
+    }
+    h1{margin:0 0 8px; font-size:40px; line-height:1.1}
+    .sub{color:var(--muted); max-width:72ch; margin:0 0 16px; font-size:16px}
+    .ctaRow{display:flex; flex-wrap:wrap; gap:10px; margin-top:16px}
+    .btn{
+      display:inline-flex; align-items:center; gap:10px;
+      padding:10px 14px;
+      border-radius:12px;
+      border:1px solid var(--line);
+      background: rgba(255,255,255,.04);
+      color:var(--text);
+      font-weight:600;
+    }
+    .btn.primary{
+      background: linear-gradient(135deg, rgba(125,211,252,.22), rgba(167,139,250,.20));
+      border-color: rgba(255,255,255,.18);
+    }
+    .btn:hover{text-decoration:none; transform: translateY(-1px)}
+    .grid{
+      display:grid;
+      grid-template-columns: repeat(12, 1fr);
+      gap:14px;
+      margin-top:18px;
+    }
+    .card{
+      border:1px solid var(--line);
+      background: rgba(255,255,255,.03);
+      border-radius:var(--radius);
+      padding:18px 18px 16px;
+      box-shadow: 0 10px 30px rgba(0,0,0,.22);
+    }
+    .span6{grid-column: span 6;}
+    .span4{grid-column: span 4;}
+    .span8{grid-column: span 8;}
+    .span12{grid-column: span 12;}
+    @media (max-width: 900px){
+      h1{font-size:34px}
+      .span6,.span4,.span8{grid-column: span 12;}
+      .navlinks{display:none}
+    }
+    h2{margin:0 0 10px; font-size:20px}
+    h3{margin:0 0 8px; font-size:16px; color:var(--text)}
+    .kicker{
+      display:inline-flex; align-items:center; gap:8px;
+      color: var(--muted);
+      font-weight:600;
+      font-size:13px;
+      margin-bottom:10px;
+      letter-spacing:.25px;
+      text-transform:uppercase;
+    }
+    .tag{
+      display:inline-flex; align-items:center;
+      padding:4px 8px;
+      border-radius:999px;
+      border:1px solid var(--line);
+      font-size:12px;
+      color:var(--muted);
+      background: rgba(255,255,255,.03);
+      margin-right:6px;
+      margin-top:6px;
+    }
+    ul{margin:10px 0 0 18px; padding:0}
+    li{margin:6px 0; color:var(--muted)}
+    .steps{
+      counter-reset: step;
+      list-style:none;
+      padding:0; margin:10px 0 0;
+    }
+    .steps li{
+      display:flex;
+      gap:12px;
+      padding:10px 0;
+      border-top:1px solid var(--line);
+      margin:0;
+      color:var(--muted);
+    }
+    .steps li:first-child{border-top:none}
+    .num{
+      flex:0 0 auto;
+      width:28px; height:28px;
+      border-radius:999px;
+      display:grid; place-items:center;
+      background: rgba(125,211,252,.16);
+      border:1px solid rgba(125,211,252,.28);
+      color:var(--text);
+      font-weight:800;
+      font-size:13px;
+      margin-top:2px;
+    }
+    .callout{
+      padding:14px 14px;
+      border-radius:14px;
+      border:1px dashed rgba(255,255,255,.16);
+      background: rgba(255,255,255,.03);
+      color:var(--muted);
+      margin-top:12px;
+    }
+    details{
+      border-top:1px solid var(--line);
+      padding:12px 0;
+    }
+    summary{
+      cursor:pointer;
+      font-weight:700;
+      color:var(--text);
+      list-style:none;
+    }
+    summary::-webkit-details-marker{display:none}
+    footer{
+      max-width:var(--max);
+      margin:0 auto;
+      padding:22px 18px 40px;
+      color:var(--muted);
+      border-top:1px solid var(--line);
+    }
+    .small{font-size:13px}
+    .twoCol{
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap:12px;
+      margin-top:10px;
+    }
+    @media (max-width: 900px){
+      .twoCol{grid-template-columns: 1fr;}
+    }
+    .notice{
+      display:flex; gap:10px; align-items:flex-start;
+      padding:12px 12px;
+      border-radius:14px;
+      background: rgba(251,191,36,.08);
+      border:1px solid rgba(251,191,36,.18);
+      color: var(--muted);
+      margin-top:12px;
+    }
+    .notice b{color:var(--text)}
+    .copy{
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono","Courier New", monospace;
+      font-size:12px;
+      border:1px solid var(--line);
+      background: rgba(0,0,0,.25);
+      padding:10px;
+      border-radius:12px;
+      overflow:auto;
+      white-space:pre;
+    }
+  </style>
+</head>
+
+<body>
+<header>
+  <div class="nav">
+    <div class="brand">
+      <span class="dot" aria-hidden="true"></span>
+      <span>Real Broker BC • Mentor Program</span>
+    </div>
+    <nav class="navlinks" aria-label="Page navigation">
+      <a class="pill" href="#overview">Overview</a>
+      <a class="pill" href="#requirements">Requirements</a>
+      <a class="pill" href="#how-it-works">How it works</a>
+      <a class="pill" href="#mentors">Mentors</a>
+      <a class="pill" href="#training">Training</a>
+      <a class="pill" href="#faq">FAQ</a>
+      <a class="pill" href="#contact">Contacts</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="top">
+    <div class="kicker">British Columbia • New Licensee Support</div>
+    <h1>New Agent Mentor Program</h1>
+    <p class="sub">
+      For brand new Real Broker agents in BC who are completing the BCFSA Applied Practice Course (APC).
+      This page explains eligibility, the mentor agreement, available mentor lists, and training resources.
+    </p>
+    <div class="ctaRow">
+      <a class="btn primary" href="https://support.therealbrokerage.com/hc/en-us/articles/23563972741271-British-Columbia-Mentor-Program" target="_blank" rel="noopener">Open Real BC Mentor Program</a>
+      <a class="btn" href="https://www.bcfsa.ca/industry-resources/real-estate-professional-resources/education-and-licensing/licensing-education/applied-practice-course" target="_blank" rel="noopener">BCFSA: Applied Practice Course</a>
+      <a class="btn" href="#contact">Contact onboarding / broker team</a>
+    </div>
+
+    <div class="grid">
+      <div class="card span6" id="overview">
+        <div class="kicker">What this is</div>
+        <h2>Local supervision + practical support</h2>
+        <p class="small" style="color:var(--muted); margin:0;">
+          The mentor program pairs a local experienced Real agent (“Mentor”) with a first-time licensed agent (“Agent”)
+          to support brokerage-supervised APC assignments and help you operate safely and compliantly.
+        </p>
+        <div style="margin-top:10px;">
+          <span class="tag">Transactions</span>
+          <span class="tag">Compliance</span>
+          <span class="tag">Systems & process</span>
+          <span class="tag">Confidence</span>
+        </div>
+      </div>
+
+      <div class="card span6" id="requirements">
+        <div class="kicker">Eligibility</div>
+        <h2>Before you can join as a new licensee</h2>
+        <ul>
+          <li>Complete a portion of the Applied Practice Course (APC).</li>
+          <li>Be issued a <b style="color:var(--text);">First Time License</b> from BCFSA.</li>
+          <li>Sign the BC Mentor Agreement through Real onboarding.</li>
+        </ul>
+        <div class="notice">
+          <div aria-hidden="true">⚠️</div>
+          <div><b>Non-negotiable:</b> mentorship is tied to completion of brokerage-supervised APC assignments. If you skip this, you create compliance risk for yourself and the brokerage.</div>
+        </div>
+      </div>
+
+      <div class="card span8" id="how-it-works">
+        <div class="kicker">Process</div>
+        <h2>How the mentorship works</h2>
+        <ol class="steps">
+          <li><span class="num">1</span><div><b style="color:var(--text);">Onboarding triggers the Mentor Agreement.</b><br/>The Mentor Agreement sets expectations and supervision guidelines.</div></li>
+          <li><span class="num">2</span><div><b style="color:var(--text);">You’re matched with a mentor.</b><br/>Choose from the BC mentor list (or onboarding will assist).</div></li>
+          <li><span class="num">3</span><div><b style="color:var(--text);">You execute APC assignments with supervision.</b><br/>Use your mentor for practical guidance, transaction workflow, and compliance.</div></li>
+          <li><span class="num">4</span><div><b style="color:var(--text);">You complete the APC requirements.</b><br/>Graduate from “new licensee” training wheels → fully independent operations.</div></li>
+        </ol>
+        <div class="callout">
+          <b style="color:var(--text);">Tip:</b> Treat your mentor like your “risk manager.” If you’re about to do something you can’t clearly explain, pause and ask.
+        </div>
+      </div>
+
+      <div class="card span4" id="mentors">
+        <div class="kicker">Who can help</div>
+        <h2>Available mentors</h2>
+        <p class="small" style="color:var(--muted); margin:0 0 10px;">
+          The live mentor list is maintained by Real. Use the official list for names and contact details.
+        </p>
+        <a class="btn primary" href="https://support.therealbrokerage.com/hc/en-us/articles/24155497646743-British-Columbia-Available-Mentors" target="_blank" rel="noopener">Open BC Mentor List</a>
+        <div style="height:10px"></div>
+        <a class="btn" href="https://support.therealbrokerage.com/hc/en-us/articles/24028367120535-British-Columbia-Available-Teams" target="_blank" rel="noopener">Open BC Teams List</a>
+      </div>
+
+      <div class="card span12" id="training">
+        <div class="kicker">Training</div>
+        <h2>Training & resources (registration links)</h2>
+        <div class="twoCol">
+          <div>
+            <h3>Real Broker resources</h3>
+            <ul>
+              <li><a href="https://support.therealbrokerage.com/hc/en-us/articles/23563972741271-British-Columbia-Mentor-Program" target="_blank" rel="noopener">British Columbia – Mentor Program</a></li>
+              <li><a href="https://support.therealbrokerage.com/hc/en-us/sections/23242653806103-Mentor-Program-All-Resources" target="_blank" rel="noopener">Mentor Program – All Resources</a></li>
+              <li><a href="https://support.therealbrokerage.com/hc/en-us/articles/10096306635799-British-Columbia-Canada" target="_blank" rel="noopener">British Columbia, Canada – support contacts</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3>BCFSA licensing & APC</h3>
+            <ul>
+              <li><a href="https://www.bcfsa.ca/industry-resources/real-estate-professional-resources/education-and-licensing" target="_blank" rel="noopener">BCFSA – Education & Licensing</a></li>
+              <li><a href="https://www.bcfsa.ca/industry-resources/real-estate-professional-resources/education-and-licensing/licensing-education/applied-practice-course" target="_blank" rel="noopener">BCFSA – Applied Practice Course</a></li>
+              <li><a href="https://www.bcfsa.ca/industry-resources/real-estate-professional-resources/education-and-licensing/licensing-education/applied-practice-course/frequently-asked-questions-trading-services-applied-practice-courses" target="_blank" rel="noopener">BCFSA – APC FAQs</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="twoCol" style="margin-top:14px;">
+          <div>
+            <h3>Internal training docs</h3>
+            <ul>
+              <li><a href="https://docs.google.com/document/d/1PZkQwiAbhFOYlzsz3Iqn05WoevbEaESQXUaj0Temk0c/edit?tab=t.0" target="_blank" rel="noopener">Agent Training & Resources (registration links)</a></li>
+              <li><a href="https://docs.google.com/document/d/1Rg8dQKpKzWCAsWVMsUQfW50HZT7NtKUo2p9v7VF19uk/edit?tab=t.0" target="_blank" rel="noopener">Agent Training & Resources (additional)</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3>Mentor agreement</h3>
+            <p class="small" style="color:var(--muted); margin:0 0 10px;">
+              The BC Mentor Agreement is completed through onboarding. After both parties sign, follow the official instructions for submission.
+            </p>
+            <a class="btn" href="https://support.therealbrokerage.com/hc/en-us/articles/23563972741271-British-Columbia-Mentor-Program" target="_blank" rel="noopener">See agreement steps</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="card span12" id="faq">
+        <div class="kicker">FAQ</div>
+        <h2>Common questions</h2>
+
+        <details>
+          <summary>Do I need a mentor even if I’m “confident”?</summary>
+          <div class="small" style="color:var(--muted); padding-top:8px;">
+            Yes. This is about supervised APC completion and compliance. Confidence is not a control.
+          </div>
+        </details>
+
+        <details>
+          <summary>What should I use my mentor for?</summary>
+          <div class="small" style="color:var(--muted); padding-top:8px;">
+            Transaction workflow, forms and disclosures, agency/contract questions, negotiation frameworks, and “what happens next” execution.
+          </div>
+        </details>
+
+        <details>
+          <summary>How do I find a mentor?</summary>
+          <div class="small" style="color:var(--muted); padding-top:8px;">
+            Use the official BC Available Mentors list (linked above) or ask onboarding to match you.
+          </div>
+        </details>
+
+        <details>
+          <summary>Where do I send the signed mentor agreement?</summary>
+          <div class="small" style="color:var(--muted); padding-top:8px;">
+            Follow the submission instructions in the official Real BC Mentor Program article.
+          </div>
+        </details>
+      </div>
+
+      <div class="card span12" id="contact">
+        <div class="kicker">Help</div>
+        <h2>Contacts</h2>
+        <p class="small" style="color:var(--muted); margin:0 0 10px;">
+          For onboarding and BC brokerage support, use the official contact channels in Real’s BC support article.
+        </p>
+        <a class="btn primary" href="https://support.therealbrokerage.com/hc/en-us/articles/10096306635799-British-Columbia-Canada" target="_blank" rel="noopener">Open Real BC Contact Info</a>
+
+        <div class="callout">
+          <b style="color:var(--text);">Operational standard:</b> If you’re unsure, ask before you act. Clean compliance beats “fast” every time.
+        </div>
+      </div>
+
+      <div class="card span12">
+        <div class="kicker">Optional</div>
+        <h2>Want this hosted as a public link?</h2>
+        <p class="small" style="color:var(--muted); margin:0 0 12px;">
+          Easiest: GitHub Pages. Drop this file in a repo as <b style="color:var(--text);">index.html</b> and enable Pages.
+          If you want a Real-branded URL (e.g., realbrokerbc.ca/mentor), host it on your domain and point it to the same file.
+        </p>
+        <div class="copy">GitHub Pages steps:
+1) Create repo (public or internal)
+2) Add this file as index.html
+3) Settings → Pages → Deploy from branch (main / root)
+4) Your link appears (share it)</div>
+      </div>
+
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="small">
+    This page links to official Real Broker and BCFSA resources. Always follow current BCFSA requirements and Real Broker BC policies.
+  </div>
+</footer>
+
+</body>
+</html>
